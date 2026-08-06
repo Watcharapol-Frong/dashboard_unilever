@@ -7,7 +7,6 @@ import { BuildProvider } from '@/context/BuildContext'
 import { LanguageProvider } from '@/context/LanguageContext'
 import { HelpProvider } from '@/context/HelpContext'
 import { SidebarInset, SidebarProvider } from '@/components/ui/sidebar'
-import { ChatBot } from '@/components/dashboard/ChatBot'
 import { HelpDrawer } from '@/components/help-drawer'
 
 export default function DashboardLayout({ children }: { children: React.ReactNode }) {
@@ -25,7 +24,6 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
                 <div className="flex-1 p-3 sm:p-6 overflow-x-auto">
                   {children}
                 </div>
-                <ChatBot />
               </SidebarInset>
               <HelpDrawer />
             </SidebarProvider>
