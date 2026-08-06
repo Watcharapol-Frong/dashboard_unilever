@@ -630,11 +630,7 @@ export function ChatBot() {
         {isOpen ? (
           <X className="w-6 h-6" />
         ) : (
-          <>
-            <MessageSquare className="w-6 h-6 animate-pulse" />
-            <span className="absolute -top-1 -right-1 w-3 h-3 bg-emerald-500 rounded-full border-2 border-white animate-ping" />
-            <span className="absolute -top-1 -right-1 w-3 h-3 bg-emerald-500 rounded-full border-2 border-white" />
-          </>
+          <MessageSquare className="w-6 h-6" />
         )}
       </Button>
 
