@@ -9,7 +9,6 @@
     "lint": "next lint",
     "indexes": "npx tsx scripts/create-indexes.ts",
     "build-mart": "npx tsx scripts/build-mart.ts",
-    "bulk-load": "npx tsx scripts/bulk-load.ts",
     "cleanup-views": "npx tsx scripts/drop-unused-views.ts"
   },
   "dependencies": {
